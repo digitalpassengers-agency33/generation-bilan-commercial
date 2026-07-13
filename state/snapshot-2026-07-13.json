@@ -1,0 +1,27 @@
+{
+  "runDate": "2026-07-13",
+  "windowStart": "2026-07-06",
+  "windowEnd": "2026-07-13",
+  "pipelineOpen": [
+    { "dealId": "503007660269", "name": "Château de La Dauphine - Accompagnement SEO + Ads", "amount": 72000, "proba": 0.20, "notesLastUpdated": "2026-07-09T12:00:00Z", "closedate": "2027-01-22", "score": 68, "tier": "moyen" },
+    { "dealId": "505532217560", "name": "Match Event - Projet Suivi Hubpost et Marketing", "amount": 40000, "proba": 0.10, "notesLastUpdated": "2026-07-10T12:17:51Z", "closedate": "2026-07-31", "score": 64, "tier": "moyen" },
+    { "dealId": "504550860015", "name": "Muji - Stratégie EMailing Automatisées et éxécution", "amount": 15000, "proba": 0.10, "notesLastUpdated": null, "closedate": "2026-06-29", "score": 14, "tier": "critique" },
+    { "dealId": "502365790433", "name": "Conseils Ads MN Photo Vidéo", "amount": 14070, "proba": 0.70, "notesLastUpdated": "2026-06-11T08:00:00Z", "closedate": "2026-07-31", "score": 65, "tier": "moyen" },
+    { "dealId": "505532270793", "name": "FICEP - Ads Campaign", "amount": 12000, "proba": 0.20, "notesLastUpdated": "2026-07-03T09:56:36Z", "closedate": "2026-07-23", "score": 52, "tier": "moyen" },
+    { "dealId": "503207739592", "name": "Visibilité AéroConcept", "amount": 3000, "proba": 0.20, "notesLastUpdated": "2026-05-20T09:38:57Z", "closedate": "2026-07-31", "score": 45, "tier": "moyen" },
+    { "dealId": "506128851151", "name": "Tajan - Audit SEO avant refonte", "amount": 3000, "proba": 0.70, "notesLastUpdated": "2026-06-29T07:59:54Z", "closedate": "2026-06-19", "score": 50, "tier": "moyen" },
+    { "dealId": "505631741161", "name": "Inter Invest - Elvest - Conseils Marketing Hubspot", "amount": 1890, "proba": 0.70, "notesLastUpdated": "2026-06-29T13:00:00Z", "closedate": "2026-07-24", "score": 72, "tier": "bon" },
+    { "dealId": "50331167304", "name": "CGP Hubspot Marketing Pro 5 Seats", "amount": null, "proba": 0.30, "notesLastUpdated": "2026-02-02T09:51:14Z", "closedate": "2026-09-24", "pipeline": "partner" },
+    { "dealId": "58112529167", "name": "Commerce Hub 8 personnes", "amount": null, "proba": 0.20, "notesLastUpdated": "2026-07-09T12:30:00Z", "closedate": "2026-09-24", "pipeline": "partner" }
+  ],
+  "contactsSeen": [
+    "813180338402", "815413536956", "815608748270", "815732931819", "816115854548",
+    "816254816487", "816977187022", "817155896527", "817517128914", "817657538806",
+    "817803033824", "817806164203", "817769374962", "817959083227", "817959276762",
+    "818183169257", "818385016009", "818463677640", "813184752828"
+  ],
+  "caYtdNet": 597650.84,
+  "caSemaine": 74276,
+  "caPerduSemaine": 0,
+  "note": "Premier run de la routine — aucun snapshot antérieur trouvé dans /state. Les badges d'évolution du pipeline (hausse/baisse/stable/MODIFIÉ) pourront être calculés à partir du prochain run."
+}
