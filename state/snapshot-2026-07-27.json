@@ -2,6 +2,12 @@
   "run_date": "2026-07-27",
   "window_start": "2026-07-20",
   "window_end": "2026-07-27",
+  "run_notes": [
+    "PPTX genere et QA (22 slides) via skill dp-pptx, livre directement a l'utilisateur (SendUserFile) car l'upload Google Drive inline (create_file en base64) depasse la limite de taille d'un appel d'outil pour un fichier de 425KB (~540k tokens en base64).",
+    "Dossier Drive 'Digital Passengers/Reporting/Bilan Commercial Hebdo' cree (id dans drive-folder-id.txt) mais fichier non uploade cette semaine pour la raison ci-dessus.",
+    "Brouillon Gmail non cree : le connecteur Gmail de cette session n'expose que get_message et update_draft (necessite un draftId existant), aucun outil de creation/recherche de brouillon disponible. Contenu du mail redige et livre a l'utilisateur directement a la place.",
+    "Alerte qualite de donnees : 57 contacts crees le 20/07 entre 07h31 et 08h53 via source OFFLINE+EXTENSION, emails personnels generiques, quasi aucun nom/poste renseigne (sauf 2 profils etudiants EDHEC/KEDGE) -- ressemble a un import en masse ou une extension de capture de contacts plutot qu'a des leads organiques. A verifier avec Mathieu avant le prochain run."
+  ],
   "pipeline_open": [
     {
       "dealId": "503007660269",
