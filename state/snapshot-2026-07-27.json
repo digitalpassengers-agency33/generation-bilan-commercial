@@ -1,0 +1,102 @@
+{
+  "run_date": "2026-07-27",
+  "window_start": "2026-07-20",
+  "window_end": "2026-07-27",
+  "pipeline_open": [
+    {
+      "dealId": "503007660269",
+      "dealname": "Château de La Dauphine - Accompagnement SEO + Ads",
+      "amount": 72000,
+      "probability": 0.20,
+      "notes_last_updated": "2026-07-09T12:00:00Z",
+      "closedate": "2027-01-22T07:31:17.729Z",
+      "owner": "19329620",
+      "score": 53,
+      "sentiment": "moyen"
+    },
+    {
+      "dealId": "505532217560",
+      "dealname": "Match Event - Projet Suivi Hubpost et Marketing",
+      "amount": 40000,
+      "probability": 0.10,
+      "notes_last_updated": "2026-07-16T15:14:35.634Z",
+      "closedate": "2026-07-31T08:08:13.354Z",
+      "owner": "19329620",
+      "score": 48,
+      "sentiment": "moyen"
+    },
+    {
+      "dealId": "510286162117",
+      "dealname": "Bat IA - ADS",
+      "amount": 15000,
+      "probability": 0.20,
+      "notes_last_updated": "2026-07-22T15:53:55.585Z",
+      "closedate": "2026-08-31T09:09:05.151Z",
+      "owner": "16292471",
+      "score": 68,
+      "sentiment": "moyen"
+    },
+    {
+      "dealId": "504550860015",
+      "dealname": "Muji - Stratégie EMailing Automatisées et éxécution",
+      "amount": 15000,
+      "probability": 0.10,
+      "notes_last_updated": null,
+      "closedate": "2026-06-29T06:52:08.344Z",
+      "owner": "19329620",
+      "score": 4,
+      "sentiment": "critique"
+    },
+    {
+      "dealId": "505532270793",
+      "dealname": "FICEP - Ads Campaign",
+      "amount": 12000,
+      "probability": 0.20,
+      "notes_last_updated": "2026-07-03T09:56:36Z",
+      "closedate": "2026-07-23T13:48:13.716Z",
+      "owner": "19329620",
+      "score": 33,
+      "sentiment": "fragile"
+    },
+    {
+      "dealId": "506128851151",
+      "dealname": "Tajan - Audit SEO avant refonte",
+      "amount": 3000,
+      "probability": 0.70,
+      "notes_last_updated": "2026-07-20T13:04:20Z",
+      "closedate": "2026-07-31T08:11:17.506Z",
+      "owner": "19329620",
+      "score": 72,
+      "sentiment": "bon"
+    },
+    {
+      "dealId": "505631741161",
+      "dealname": "Inter Invest - Elvest - Conseils Marketing Hubspot",
+      "amount": 1890,
+      "probability": 0.70,
+      "notes_last_updated": "2026-06-29T13:00:00Z",
+      "closedate": "2026-07-24T13:47:30.588Z",
+      "owner": "19329620",
+      "score": 53,
+      "sentiment": "moyen"
+    }
+  ],
+  "pipeline_partenaire_excluded": [
+    {"dealId": "50331167304", "dealname": "CGP Hubspot Marketing Pro 5 Seats", "closedate": "2026-09-24T09:09:12.189Z"},
+    {"dealId": "58112529167", "dealname": "Commerce Hub 8 personnes", "closedate": "2026-09-24T09:08:58.111Z"}
+  ],
+  "contacts_seen_this_week": [
+    "824029855955","824467135697","824035043564","825526362321","824467135733","824030577913","824035044565","824035044595","825526363360","825526363380","824029858031","824030579932","824467137775","824033608932","824030580940","824035766510","824035048693","825526367479","824034332901","825526368485","824030584047","825526369492","824029863157","824034334938","824033615086","824035773652","824034338000","825526374644","825526375620","824035056832","824035059960","824034346200","824033627334","824029875436","824029876438","824035065055","824033635540","824034355444","824035071210","824030604537","824034357465","824033638641","824035074254","824035074272","824030606578","824033639652","824034359504","824030608570","824035795180","824035076311","824467169492","824030608620","824029886670","824034361548","824030609606","824034361582","824035797189",
+    "826883323105","827971506422","828130469077","828299845855","828397269208","829183587554","831308805330"
+  ],
+  "kpis": {
+    "ca_semaine": 0,
+    "ca_perdu_semaine": 3000,
+    "ca_ytd_net": 594206.84,
+    "pct_objectif": 0.814,
+    "gap_restant": 135793.16,
+    "tresorerie_encaissee_ytd_standard": 594206.84,
+    "tresorerie_encaissee_ytd_j30": 594206.84,
+    "gap_tresorerie": 92793.16
+  }
+}
