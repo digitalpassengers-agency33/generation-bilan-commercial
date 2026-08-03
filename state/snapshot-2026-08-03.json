@@ -1,0 +1,43 @@
+{
+  "runDate": "2026-08-03",
+  "windowStart": "2026-07-27",
+  "windowEnd": "2026-08-03",
+  "note": "Premier snapshot JSON persisté en git pour cette routine. Aucun /state/*.json n'existait dans le repo aux runs precedents (07-13, 07-20, 07-27) - les comparaisons semaine precedente pour ce run ont ete reconstruites a partir du contenu texte du deck reel du 27 juillet 2026 (Drive fileId 1H8_tKrzxn09pEbU7iBDjy1uksvHmAy7x), pas d'un snapshot JSON.",
+  "pipelineOpen": [
+    {"dealId": "503007660269", "dealname": "Château de La Dauphine - Accompagnement SEO + Ads", "amount": 72000, "pipeline": "default", "probability": 0.20, "notes_last_updated": "2026-07-09T12:00:00Z", "closedate": "2027-01-22", "score": 53, "state": "moyen"},
+    {"dealId": "505532217560", "dealname": "Match Event - Projet Suivi Hubpost et Marketing", "amount": 40000, "pipeline": "default", "probability": 0.10, "notes_last_updated": "2026-07-16T15:14:35.634Z", "closedate": "2026-07-31", "score": 29, "state": "critique"},
+    {"dealId": "504550860015", "dealname": "Muji - Stratégie EMailing Automatisées et éxécution", "amount": 15000, "pipeline": "default", "probability": 0.10, "notes_last_updated": null, "closedate": "2026-09-15", "score": 34, "state": "fragile"},
+    {"dealId": "510286162117", "dealname": "Bat IA - ADS", "amount": 15000, "pipeline": "default", "probability": 0.20, "notes_last_updated": "2026-07-31T08:38:51Z", "closedate": "2026-08-31", "score": 68, "state": "moyen"},
+    {"dealId": "505532270793", "dealname": "FICEP - Ads Campaign", "amount": 12000, "pipeline": "default", "probability": 0.20, "notes_last_updated": "2026-07-03T09:56:36Z", "closedate": "2026-07-23", "score": 25, "state": "critique"},
+    {"dealId": "506128851151", "dealname": "Tajan - Audit SEO avant refonte", "amount": 3000, "pipeline": "default", "probability": 0.70, "notes_last_updated": "2026-07-20T13:04:20Z", "closedate": "2026-07-31", "score": 53, "state": "moyen"},
+    {"dealId": "505631741161", "dealname": "Inter Invest - Elvest - Conseils Marketing Hubspot", "amount": 1890, "pipeline": "default", "probability": 0.70, "notes_last_updated": "2026-06-29T13:00:00Z", "closedate": "2026-09-15", "score": 65, "state": "moyen"},
+    {"dealId": "50331167304", "dealname": "CGP Hubspot Marketing Pro 5 Seats", "amount": null, "pipeline": "81ee3345-1b0f-42aa-9e78-580614546602", "probability": 0.30, "notes_last_updated": "2026-02-02T09:51:14Z", "closedate": "2026-09-24", "score": null, "state": "pipeline_partenaire_exclu"},
+    {"dealId": "58112529167", "dealname": "Commerce Hub 8 personnes", "amount": null, "pipeline": "81ee3345-1b0f-42aa-9e78-580614546602", "probability": 0.20, "notes_last_updated": "2026-07-27T13:30:00Z", "closedate": "2026-09-24", "score": null, "state": "pipeline_partenaire_exclu"}
+  ],
+  "contactsSeenThisWeek": [
+    {"contactId": "831509705940", "name": "Jose Tunuanga", "createdate": "2026-07-27T08:24:23.278Z"},
+    {"contactId": "831538345160", "name": "Alexandra Garza", "createdate": "2026-07-27T08:31:06.637Z"},
+    {"contactId": "831874745545", "name": "Philippe Le Moal", "createdate": "2026-07-27T14:47:25.816Z"},
+    {"contactId": "832141906152", "name": "Sandrine Dumas", "createdate": "2026-07-27T20:15:56.734Z"},
+    {"contactId": "833376924877", "name": "Morgane Bonet", "createdate": "2026-07-29T13:48:12.716Z"}
+  ],
+  "macroKpis": {
+    "ca_ytd_net": 594206.84,
+    "pct_objectif": 0.814,
+    "gap_restant": 135793.16,
+    "mois_restants": 4,
+    "rythme_requis_mensuel": 33948.29,
+    "ca_semaine": 0,
+    "ca_perdu_semaine": 0,
+    "deals_gagnes_semaine": 0,
+    "deals_perdus_semaine": 0
+  },
+  "tresorerie": {
+    "encaissee_ytd_standard": 594206.84,
+    "encaissee_ytd_j30": 594206.84,
+    "gap_tresorerie": 92793.16,
+    "scenarios_standard": {"tout_septembre": 127113.9, "reparti_sept_oct": 139538.6, "tout_octobre": 154655.27},
+    "scenarios_j30": {"tout_septembre": 154655.27, "reparti_sept_oct": 185586.32, "tout_octobre": 231982.9},
+    "objectif_atteignable_j30_meme_100pct_gap_ca": false
+  }
+}
