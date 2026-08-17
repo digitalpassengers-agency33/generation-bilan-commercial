@@ -1,0 +1,139 @@
+{
+  "run_date": "2026-08-17",
+  "window_start": "2026-08-10",
+  "window_end": "2026-08-17",
+  "pipeline_open_deals": [
+    {
+      "deal_id": "503007660269",
+      "dealname": "Château de La Dauphine - Accompagnement SEO + Ads",
+      "amount": 72000,
+      "probability": 0.2,
+      "closedate": "2027-01-22T07:31:17.729Z",
+      "notes_last_updated": "2026-07-09T12:00:00Z",
+      "owner_id": "19329620",
+      "pipeline": "default",
+      "score": 45,
+      "score_label": "moyen"
+    },
+    {
+      "deal_id": "505532217560",
+      "dealname": "Match Event - Projet Suivi Hubpost et Marketing",
+      "amount": 40000,
+      "probability": 0.1,
+      "closedate": "2026-07-31T08:08:13.354Z",
+      "notes_last_updated": "2026-07-16T15:14:35.634Z",
+      "owner_id": "19329620",
+      "pipeline": "default",
+      "score": 11,
+      "score_label": "critique"
+    },
+    {
+      "deal_id": "510286162117",
+      "dealname": "Bat IA - ADS",
+      "amount": 15000,
+      "probability": 0.2,
+      "closedate": "2026-08-31T09:09:05.151Z",
+      "notes_last_updated": "2026-07-31T08:38:51Z",
+      "owner_id": "16292471",
+      "pipeline": "default",
+      "score": 45,
+      "score_label": "moyen"
+    },
+    {
+      "deal_id": "504550860015",
+      "dealname": "Muji - Stratégie EMailing Automatisées et éxécution",
+      "amount": 15000,
+      "probability": 0.1,
+      "closedate": "2026-09-15T13:05:50.264Z",
+      "notes_last_updated": null,
+      "owner_id": "19329620",
+      "pipeline": "default",
+      "score": 34,
+      "score_label": "fragile"
+    },
+    {
+      "deal_id": "505532270793",
+      "dealname": "FICEP - Ads Campaign",
+      "amount": 12000,
+      "probability": 0.2,
+      "closedate": "2026-07-23T13:48:13.716Z",
+      "notes_last_updated": "2026-07-03T09:56:36Z",
+      "owner_id": "19329620",
+      "pipeline": "default",
+      "score": 15,
+      "score_label": "critique"
+    },
+    {
+      "deal_id": "506128851151",
+      "dealname": "Tajan - Audit SEO avant refonte",
+      "amount": 3000,
+      "probability": 0.7,
+      "closedate": "2026-07-31T08:11:17.506Z",
+      "notes_last_updated": "2026-07-20T13:04:20Z",
+      "owner_id": "19329620",
+      "pipeline": "default",
+      "score": 43,
+      "score_label": "fragile"
+    },
+    {
+      "deal_id": "505631741161",
+      "dealname": "Inter Invest - Elvest - Conseils Marketing Hubspot",
+      "amount": 1890,
+      "probability": 0.7,
+      "closedate": "2026-09-15T13:06:33.145Z",
+      "notes_last_updated": "2026-06-29T13:00:00Z",
+      "owner_id": "19329620",
+      "pipeline": "default",
+      "score": 65,
+      "score_label": "moyen"
+    },
+    {
+      "deal_id": "50331167304",
+      "dealname": "CGP Hubspot Marketing Pro 5 Seats",
+      "amount": null,
+      "probability": 0.3,
+      "closedate": "2026-09-24T09:09:12.189Z",
+      "notes_last_updated": "2026-02-02T09:51:14Z",
+      "owner_id": "19329620",
+      "pipeline": "81ee3345-1b0f-42aa-9e78-580614546602",
+      "score": null,
+      "score_label": "hors_forecast_partenaire"
+    },
+    {
+      "deal_id": "58112529167",
+      "dealname": "Commerce Hub 8 personnes",
+      "amount": null,
+      "probability": 0.2,
+      "closedate": "2026-09-24T09:08:58.111Z",
+      "notes_last_updated": "2026-08-10T13:59:29Z",
+      "owner_id": "19329620",
+      "pipeline": "81ee3345-1b0f-42aa-9e78-580614546602",
+      "score": null,
+      "score_label": "hors_forecast_partenaire"
+    }
+  ],
+  "contacts_seen_this_week": [
+    {
+      "contact_id": "841906134214",
+      "name": "Jessica Foster",
+      "company": "Furniture Box",
+      "createdate": "2026-08-10T13:50:31.467Z",
+      "connected": false
+    },
+    {
+      "contact_id": "846439109880",
+      "name": "Lafon Paule",
+      "company": "Le domaine des animaux",
+      "createdate": "2026-08-16T16:51:05.029Z",
+      "connected": false
+    }
+  ],
+  "kpis": {
+    "ca_ytd_net": 594206.84,
+    "pct_objectif": 0.814,
+    "gap_restant": 135793.16,
+    "ca_semaine": 0,
+    "ca_perdu_semaine": 0,
+    "tresorerie_encaissee_ytd": 594206.84
+  }
+}
