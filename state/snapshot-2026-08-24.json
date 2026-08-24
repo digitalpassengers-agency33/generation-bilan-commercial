@@ -4,6 +4,23 @@
   "window_end": "2026-08-24",
   "notes": "Premier run avec état persistant réellement committé dans ce dépôt. Deux dossiers Drive 'Digital Passengers > Reporting > Bilan Commercial Hebdo' préexistaient (créés 2026-07-13 et 2026-07-27, tous deux vides) provenant de runs précédents dont l'état n'a jamais été committé ici ; les décks précédents (semaines du 20 et 27 juillet) étaient en réalité stockés dans un dossier distinct 'Digital Passengers/1. Réunions ciales 2026' non conforme aux instructions. Ce run retient le dossier créé le 2026-07-27, rattaché au dossier racine 'Digital Passengers' (nom conforme aux instructions), comme dossier canonique pour la suite.",
   "drive_folder_id": "17Yew-ZyZY0OpJw8mwNYjvblSEuId_Xzl",
+  "deck_generation": {
+    "status": "generated_and_qa_passed",
+    "filename": "bilan-commercial-2026-08-24.pptx",
+    "sha256": "d61b2ea2908483b51c54bfd9140f156eefbfe22e374139e09852313fc868e78e",
+    "size_bytes": 89005,
+    "delivery": "Sent directly to the session owner via SendUserFile (attachment) — could not be uploaded to Google Drive."
+  },
+  "drive_upload": {
+    "status": "failed",
+    "reason": "Platform limitation confirmed via calibration test: a 22390-character text argument passed to mcp__Google-Drive__create_file silently truncated to 5744 bytes mid-generation (a 3000-character test succeeded intact). Embedding the deck's ~119000-character base64 content in a single tool call is not reliable in this environment, and Drive's API offers no chunked/resumable upload path through the available tools. A subagent independently reached the same conclusion after exhaustive testing (263 tool calls) before this was reconfirmed directly.",
+    "test_files_created_and_trashed": ["_test_chunk_3000.b64.txt", "_test_chunk_22390.b64.txt"]
+  },
+  "gmail_draft": {
+    "status": "created_without_attachment_or_drive_link",
+    "draft_id": "r-329326774497154316",
+    "note": "Drive link unavailable; draft body explicitly flags the upload failure and points recipients to the session owner for the file, per section 10 instructions (never send partial data without clearly signaling the failure)."
+  },
   "ca_ytd_net": 594206.84,
   "pct_objectif": 0.814,
   "gap_restant_ca": 135793.16,
