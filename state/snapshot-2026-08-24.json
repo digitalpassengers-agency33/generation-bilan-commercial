@@ -1,0 +1,28 @@
+{
+  "run_date": "2026-08-24",
+  "window_start": "2026-08-17",
+  "window_end": "2026-08-24",
+  "notes": "Premier run avec état persistant réellement committé dans ce dépôt. Deux dossiers Drive 'Digital Passengers > Reporting > Bilan Commercial Hebdo' préexistaient (créés 2026-07-13 et 2026-07-27, tous deux vides) provenant de runs précédents dont l'état n'a jamais été committé ici ; les décks précédents (semaines du 20 et 27 juillet) étaient en réalité stockés dans un dossier distinct 'Digital Passengers/1. Réunions ciales 2026' non conforme aux instructions. Ce run retient le dossier créé le 2026-07-27, rattaché au dossier racine 'Digital Passengers' (nom conforme aux instructions), comme dossier canonique pour la suite.",
+  "drive_folder_id": "17Yew-ZyZY0OpJw8mwNYjvblSEuId_Xzl",
+  "ca_ytd_net": 594206.84,
+  "pct_objectif": 0.814,
+  "gap_restant_ca": 135793.16,
+  "gap_tresorerie": 92793.16,
+  "pipeline_deals": [
+    {"dealId": "503007660269", "dealname": "Château de La Dauphine - Accompagnement SEO + Ads", "amount": 72000, "owner_id": "19329620", "probability": 0.2, "closedate": "2027-01-22T07:31:17.729Z", "notes_last_updated": "2026-07-09T12:00:00Z", "score": 45, "status": "moyen"},
+    {"dealId": "505532217560", "dealname": "Match Event - Projet Suivi Hubpost et Marketing", "amount": 40000, "owner_id": "19329620", "probability": 0.1, "closedate": "2026-07-31T08:08:13.354Z", "notes_last_updated": "2026-08-20T06:32:43Z", "score": 34, "status": "fragile"},
+    {"dealId": "510286162117", "dealname": "Bat IA - ADS", "amount": 16500, "owner_id": "16292471", "probability": 0.2, "closedate": "2026-08-31T09:09:05.151Z", "notes_last_updated": "2026-08-17T08:19:02.942Z", "score": 52, "status": "moyen"},
+    {"dealId": "504550860015", "dealname": "Muji - Stratégie EMailing Automatisées et éxécution", "amount": 15000, "owner_id": "19329620", "probability": 0.1, "closedate": "2026-09-15T13:05:50.264Z", "notes_last_updated": null, "score": 34, "status": "fragile"},
+    {"dealId": "505532270793", "dealname": "FICEP - Ads Campaign", "amount": 12000, "owner_id": "19329620", "probability": 0.2, "closedate": "2026-07-23T13:48:13.716Z", "notes_last_updated": "2026-07-03T09:56:36Z", "score": 15, "status": "critique"},
+    {"dealId": "506128851151", "dealname": "Tajan - Audit SEO avant refonte", "amount": 3000, "owner_id": "19329620", "probability": 0.7, "closedate": "2026-07-31T08:11:17.506Z", "notes_last_updated": "2026-07-20T13:04:20Z", "score": 35, "status": "fragile"},
+    {"dealId": "505631741161", "dealname": "Inter Invest - Elvest - Conseils Marketing Hubspot", "amount": 1890, "owner_id": "19329620", "probability": 0.7, "closedate": "2026-09-15T13:06:33.145Z", "notes_last_updated": "2026-06-29T13:00:00Z", "score": 65, "status": "moyen"}
+  ],
+  "partner_pipeline_deals": [
+    {"dealId": "50331167304", "dealname": "CGP Hubspot Marketing Pro 5 Seats", "owner_id": "19329620"},
+    {"dealId": "58112529167", "dealname": "Commerce Hub 8 personnes", "owner_id": "19329620"}
+  ],
+  "contacts_seen_this_week": [
+    {"contactId": "846885078212", "email": "jb.gallerani@gmail.com", "createdate": "2026-08-17T11:00:40.038Z"},
+    {"contactId": "846917292255", "email": "tachaou.business@gmail.com", "createdate": "2026-08-17T12:16:43.564Z"}
+  ]
+}
