@@ -1,0 +1,12 @@
+{
+  "run_date": "2026-09-21",
+  "status": "failed",
+  "reason": "Required MCP connector tools unavailable in this session despite connectors showing as connected/enabledInChat=true",
+  "missing_tools": [
+    "HubSpot: search_crm_objects, get_properties, manage_crm_objects (only submit_feedback was exposed)",
+    "Google Drive: no tools exposed at all (upload/search/read)",
+    "Gmail: only delete_draft was exposed (no create_draft/send)"
+  ],
+  "action_taken": "No HubSpot data was fetched, no PPTX was generated, no Drive upload or Gmail draft was attempted, to avoid producing a report with partial or fabricated figures. User notified via push notification.",
+  "next_steps": "Re-run the routine once the HubSpot, Google Drive and Gmail connector tools are confirmed reachable (e.g. test search_crm_objects on deals, Drive file upload, Gmail draft creation) in a live/interactive session."
+}
